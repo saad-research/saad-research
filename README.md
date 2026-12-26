@@ -23,6 +23,6 @@ Final-year B.E. Computer Science, Lords Institute of Engineering and Technology 
 
 **Links**
 
-[Website](https://saad-research.github.io) · [Google Scholar](GOOGLE_SCHOLAR_LINK) · [ORCID](https://orcid.org/0009-0004-1341-3557) · [Email](mailto:saad.mohammed.shareef@gmail.com)
+[Website](https://saad-research.github.io) · [Google Scholar](https://scholar.google.com/citations?user=GMwaPWgAAAAJ) · [ORCID](https://orcid.org/0009-0004-1341-3557) · [Email](mailto:saad.mohammed.shareef@gmail.com)
 
 Open to research internships and collaborations in AI security, and MS research positions for Fall 2027.
